@@ -1,0 +1,1 @@
+{"expo":{"name":"مطابع العبادي للإعلان والديكور","slug":"alabbadi-social-hub","version":"0.1.0","android":{"package":"com.alabbadi.socialhub"},"plugins":["expo-secure-store",["expo-localization",{"supportsRTL":true,"forcesRTL":true}]]}}
